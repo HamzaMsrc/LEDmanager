@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=LED Manager
+Comment=Manage and animate your hardware RGB LEDs
+Exec=ledmanager
+Icon=org.msrcstudios.LEDmanager
+Terminal=false
+Categories=Utility;HardwareSettings;

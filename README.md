@@ -63,7 +63,7 @@ python3 -m ledmanager
 
 If LEDmanager saves you time or makes your setup glow, you can support the project:
 
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20LEDmanager-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/msrcstudios)
+[![Ko-fi](media/supportme.png)](https://ko-fi.com/msrcstudios)
 
 ## License
 

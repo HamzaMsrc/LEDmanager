@@ -44,7 +44,6 @@ No extra permission commands are needed.
 ## Run from source
 
 ```bash
-sudo dnf install python3-gobject gtk4 librsvg2
 git clone https://github.com/HamzaMsrc/LEDmanager.git
 cd LEDmanager
 sudo cp data/99-ledmanager.rules /etc/udev/rules.d/
@@ -62,4 +61,8 @@ python3 -m ledmanager
 
 ## License
 
-[GPL-3.0-or-later](LICENSE) · Made by ![MSRCstudios](data/icons/MSRC/MSRC-Studios_White.svg)
+[GPL-3.0-or-later](LICENSE) · Made by
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="data/icons/MSRC/MSRC-Studios_White.svg">
+  <img src="data/icons/MSRC/MSRC-Studios_Black.svg" height="40" alt="MSRC Studios" align="middle">
+</picture>

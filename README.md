@@ -59,6 +59,12 @@ python3 -m ledmanager
 - The udev rule lets **any local user or program** change LED values.
 - Effects run while the app is open.
 
+## Support
+
+If LEDmanager saves you time or makes your setup glow, you can support the project:
+
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20LEDmanager-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white)](https://ko-fi.com/msrcstudios)
+
 ## License
 
 [GPL-3.0-or-later](LICENSE) · Made by <img src="data/icons/MSRC/MSRC-Studios_White.svg" height="80" alt="MSRC Studios" align="middle">

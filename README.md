@@ -61,8 +61,4 @@ python3 -m ledmanager
 
 ## License
 
-[GPL-3.0-or-later](LICENSE) · Made by
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="data/icons/MSRC/MSRC-Studios_White.svg">
-  <img src="data/icons/MSRC/MSRC-Studios_Black.svg" height="40" alt="MSRC Studios" align="middle">
-</picture>
+[GPL-3.0-or-later](LICENSE) · Made by <img src="data/icons/MSRC/MSRC-Studios_White.svg" height="40" alt="MSRC Studios" align="middle">

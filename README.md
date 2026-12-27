@@ -1,3 +1,3 @@
 # LED MANAGER
 
-Controls the LEDs connectted to your Computer
+Controls the LEDs connected to your PC

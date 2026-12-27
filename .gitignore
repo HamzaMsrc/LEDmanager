@@ -1,1 +1,4 @@
-build-dir/
+__pycache__/
+dist/
+__pycache__/
+dist/

@@ -1,0 +1,39 @@
+name: ledmanager
+arch: all
+version: 1.0.0
+maintainer: MSRC Studios <HamzaMsrc@users.noreply.github.com>
+description: Control the LEDs of your connected devices
+homepage: https://github.com/HamzaMsrc/LEDmanager
+license: GPL-3.0-or-later
+
+depends: [python3, python3-gobject, gtk4, librsvg2]
+overrides:
+  deb:
+    depends: [python3, python3-gi, gir1.2-gtk-4.0, librsvg2-common]
+
+contents:
+  - src: ledmanager/
+    dst: /usr/share/ledmanager/ledmanager
+    type: tree
+  - src: data/icons/
+    dst: /usr/share/ledmanager/data/icons
+    type: tree
+  - src: data/icons/64x64/org.msrcstudios.LEDmanager.png
+    dst: /usr/share/icons/hicolor/64x64/apps/org.msrcstudios.LEDmanager.png
+  - src: data/icons/128x128/org.msrcstudios.LEDmanager.png
+    dst: /usr/share/icons/hicolor/128x128/apps/org.msrcstudios.LEDmanager.png
+  - src: data/icons/scalable/org.msrcstudios.LEDmanager.svg
+    dst: /usr/share/icons/hicolor/scalable/apps/org.msrcstudios.LEDmanager.svg
+  - src: data/org.msrcstudios.LEDmanager.desktop
+    dst: /usr/share/applications/org.msrcstudios.LEDmanager.desktop
+  - src: data/99-ledmanager.rules
+    dst: /usr/lib/udev/rules.d/99-ledmanager.rules
+  - src: packaging/ledmanager
+    dst: /usr/bin/ledmanager
+    file_info:
+      mode: 0755
+  - src: LICENSE
+    dst: /usr/share/licenses/ledmanager/LICENSE
+
+scripts:
+  postinstall: packaging/postinstall.sh

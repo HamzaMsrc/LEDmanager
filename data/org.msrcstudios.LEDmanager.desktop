@@ -1,9 +1,10 @@
 [Desktop Entry]
-Version=1.0
 Type=Application
-Name=LED Manager
-Comment=Manage and animate your hardware RGB LEDs
+Name=LEDmanager
+Comment=Control the LEDs of your devices
+Comment[de]=LEDs deiner Geräte steuern
+Comment[tr]=Cihazlarının LED’lerini yönet
 Exec=ledmanager
 Icon=org.msrcstudios.LEDmanager
+Categories=Utility;Settings;
 Terminal=false
-Categories=Utility;HardwareSettings;

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1024"
+   height="1024"
+   viewBox="0 0 292.57143 292.57143"
+   version="1.1"
+   id="svg1"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs1">
+    <rect
+       x="239.36"
+       y="642.56"
+       width="272.64001"
+       height="81.919998"
+       id="rect31" />
+  </defs>
+  <g
+     id="layer1">
+    <g
+       id="g35"
+       transform="translate(1.2378571e-4,8.2164615)">
+      <path
+         id="rect3"
+         style="fill:#000000;stroke-width:0.160378"
+         d="M 54.875992,85.016239 30.92789,169.84102 H 45.423983 L 66.147198,96.438672 V 135.87506 H 82.614274 L 94.479229,113.7322 v 56.10882 H 108.48146 V 85.016239 h -6.49051 -7.511721 -0.71875 L 80.14943,110.41858 V 85.016239 H 69.372086 Z" />
+      <path
+         id="rect13"
+         style="fill:#000000;stroke-width:0.286605"
+         d="m 113.67105,85.016181 v 8.857143 29.901786 8.66965 h 37.14677 v 14.40178 l -7.19531,7.59822 h -29.95146 v 8.85714 h 33.42858 v -0.0636 l 12.33705,-13.02734 -0.0474,-0.0446 v -17.94705 h -0.004 v -8.6317 h -37.1428 V 93.873324 h 37.14286 v -8.857143 z" />
+      <path
+         id="rect20"
+         style="fill:#000000;stroke-width:0.479033"
+         d="m 164.62641,85.016181 v 8.857143 75.949226 h 8.57143 v -39.80246 h 19.17802 l 11.26395,39.80246 h 10.01618 l 0.45536,-0.11551 -12.32255,-43.54465 8.60268,-9.08426 -0.18136,-0.17188 h 0.16127 V 93.385601 h -0.0307 v -8.36942 z m 8.57143,8.857143 h 28.60212 v 19.811386 l -7.08203,7.47824 h -21.52009 z" />
+      <path
+         id="path29"
+         style="fill:#000000;stroke-width:0.394802"
+         d="m 215.92969,85.016183 v 8.857143 48.372764 l -0.0569,0.0569 10.9933,10.99331 v 0.0658 h 34.11942 v -8.85715 h -30.78906 l -5.69531,-5.69531 V 93.873326 h 30.43024 v -2.893973 h -1.00167 v -0.540737 h 2.58426 v 0.540737 h -1.00167 v 2.893973 h 1.58259 v -3.43471 h 0.56863 0.12333 l 1.02623,2.599888 1.02623,-2.599888 h 0.59319 0.11105 v 3.43471 h 1.09989 v -8.857143 z m 41.73381,6.552455 v 2.304688 h 0.95871 z m 2.29911,0.0095 -0.94699,2.295201 h 0.94699 z" />
+      <text
+         xml:space="preserve"
+         transform="matrix(0.28571429,0,0,0.28571429,39.305331,-11.496912)"
+         id="text31"
+         style="font-style:normal;font-variant:normal;font-weight:200;font-stretch:normal;font-size:72px;font-family:Montserrat;-inkscape-font-specification:'Montserrat Ultra-Light';writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect31);fill:#000000"><tspan
+           x="239.35938"
+           y="708.73528"
+           id="tspan1">Studios</tspan></text>
+    </g>
+  </g>
+</svg>

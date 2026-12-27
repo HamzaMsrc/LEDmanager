@@ -1,0 +1,1 @@
+ACTION=="add", SUBSYSTEM=="leds", RUN+="/bin/chmod a+w /sys%p/brightness /sys%p/multi_intensity"

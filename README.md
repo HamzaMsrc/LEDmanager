@@ -68,3 +68,8 @@ If LEDmanager saves you time or makes your setup glow, you can support the proje
 ## License
 
 [GPL-3.0-or-later](LICENSE) · Made by <img src="data/icons/MSRC/MSRC-Studios_White.svg" height="80" alt="MSRC Studios" align="middle">
+
+
+### Powered By
+
+<img src="media/gplv3-127x51.png" height="80" alt="GPL" align="middle"> <img src="media/spinnin_tux.gif" height="80" alt="Linux" align="middle">
